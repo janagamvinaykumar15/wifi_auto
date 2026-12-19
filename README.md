@@ -38,15 +38,16 @@ state restoration.
 sudo apt update
 sudo apt install wifite aircrack-ng hashcat hcxdumptool hcxtools \
                  reaver bully tshark python3 -y
-
+```
 
 Optional but recommended (wordlist for cracking):
 ```bash
 sudo apt install wordlists -y
 sudo gunzip /usr/share/wordlists/rockyou.txt.gz
-
+```
 Usage
 ```bash
 cd git clone https://github.com/janagamvinaykumar15/wifi_auto
 chmod +x wifi_auto.py
 sudo python wifi_auto.py
+```
